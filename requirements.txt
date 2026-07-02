@@ -1,0 +1,3 @@
+streamlit==1.45.1
+openai==1.82.0
+runwayml==5.4.0
